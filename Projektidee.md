@@ -1,0 +1,3 @@
+#Projektidee
+
+Zu unserer Projektidee eine Mitfahrgelegenheitsanwendung umzusetzen sind wir gekommen, indem wir uns Gedanken darüber gemacht haben, was für uns Studenten interessant wäre. Schnell sind wir auch die Problematik von verspäteten oder ausfallenden Bussen und Bahnen gekommen und da bieten sich Alternativ super Mitfahrgelegenheiten an, denn viele der Studenten die, die Fachhochschule mit dem Auto erreichen, haben noch freie Plätze im Pkw.
