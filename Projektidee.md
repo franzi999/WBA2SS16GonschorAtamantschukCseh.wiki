@@ -2,7 +2,7 @@
 ## Projektidee für WBA2 SS16 von:     
 mi1635 Franziska Gonschor   
 mi1586 Sergej Atamantschuk    
-mi1609 Krisztian Cseh    
+mi1609 Krisztian Cseh        
 **Problemstellung:**   
 Viele Studenten in der Umgebung der der Th Köln haben Probleme die Hochschule mit Bus und Bahn zu erreichen, auf Grund von unzureichenden Verbindungen oder Streiks. Daher soll es nun eine Möglichkeit entstehen, bei der sich Studenten über Mitfahrgelegenheiten austauschen können, denn viele Studenten haben noch Platz auf dem Weg zur Hochschule oder wieder zurück.    
      
