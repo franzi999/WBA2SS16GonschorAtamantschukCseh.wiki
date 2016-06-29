@@ -1,4 +1,10 @@
 # Anwendungslogik     
 Im folgenden werden wir auf die Anwendungslogik unserer Mitfahrgelegenheits Anwendung eingehen.     
 Doch vielleicht stellt sich zuerst einmal die Frage „Was ist Anwendungslogik überhaupt ?“.       
-Anwendungslogik beschreibt die genaue Verknüpfung einzelner Bausteine einer Anwendung. Dabei spielt die Reihenfolge der Bausteine eine Rolle, wie auch die Parameterübergabe innerhalb der Anwendung.       
+Anwendungslogik beschreibt die genaue Verknüpfung einzelner Bausteine einer Anwendung. Dabei spielt die Reihenfolge der Bausteine eine Rolle, wie auch die Parameterübergabe innerhalb der Anwendung.    
+      
+Das Bindeglied zwischen Dienstnutzer und Datenbank stellt der Dienstgeber dar. Unser User kann über seinen Browser mit dem Dienstnutzer interagieren. Dieser ist dafür zuständig die Anfragen an den Dienstgeber weiter zu geben, welcher dann mit der Datenbank kommuniziert. Als Datenbank wird in unserem Projekt Redis verwendet.     
+Dem Dienstgeber ist es möglich, Fahrten nach Start, Ziel und Anzahl der Plätze zu filtern, sodass nur angefragte Fahrten ausgegeben werden. Genauso, kann er alle Fahrten ausgeben, sofern keine Filterkriterien angegeben werden.   
+Der Dienstnutzer stellt eine Art Vermittler zwischen Browser und Dienstgeber dar. Durch den Browser(oder REST-Client) können Befehle auf eine Ressource gesendet werden. Zum Beispiel ein GET-Befehl auf die Ressource Fahrten. Diese Anfrage wird nun an den Dienstgeber weitergeleitet. Um zu sehen ob die Request erfolgreich war oder nicht, erhält der Dienstnutzer einen HTTP-Statuscode. So wird dann der Content an den Browser gesendet. Hier ist es wichtig sich mit den gängigsten HTTP-Statuscodes auszukennen.     
+Der Dienstnutzer ist jedoch nicht nur dafür zuständig, Requests entgegen zu nehmen und weiter zu leiten, oder anschließend die Response des Servers entgegen zu nehmen und weiter zu leiten. Sondern er hat eine weitere wichtige Funktion. Für das erstellen von Seiten in einem Webservice werden EJS-Templates verwendet. Durch diese ist es möglich zum Beispiel einen GET-Befehl auf den User zu machen.    
+Das Rendern der EJS-Datei in HTML findet im Dienstnutzer statt. Welche Inhalte aus einem EJS-Template gerendert werden, hängt also damit zusammen, welche Informationen der Dienstnutzer vom Dienstgeber aus der Datenbank erhält.
