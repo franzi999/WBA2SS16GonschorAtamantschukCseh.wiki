@@ -12,13 +12,13 @@ Zum Schluss haben wir uns zu der jeweiligen Ressource mit ihren Methoden den Con
 
 | Ressource     | Methode | Semantik                                                    | Contenttype(req) | Contenttype(res) |
 |---------------|---------|-------------------------------------------------------------|------------------|------------------|
-| /fahrten        | GET     | Gibt eine Liste aller eingetragenen Fahrten der DB aus.     |                  | application/json |
-| /fahrten{id}    | GET     | Gibt Informationen zu einer bestimmten Fahrt aus.           |                  | application/json |
-|               | DELETE  | Löscht eine bestehende Fahrt.                               |                  |                  |
+| /fahrten        | GET     | Gibt eine Liste aller eingetragenen Fahrten der DB aus.     | text/plain      | application/json |
+| /fahrten{id}    | GET     | Gibt Informationen zu einer bestimmten Fahrt aus.           | text/plain      | application/json |
+|               | DELETE  | Löscht eine bestehende Fahrt.                               |  text/plain       |                  |
 |               | POST    | Erstellt eine neue Fahrt.                                   | application/json                 | application/json                 |
 |               | PUT     | Aktualisiert Informationen einer bereits vorhandenen Fahrt. | application/json |  application/json |
-| /users| GET     | Gibt alle Benutzer in einer Liste aus.                      |                  | application/json |
-| /users{id} | GET     | Gibt Informationen eines bestimmten Nutzers aus.            |                  | application/json |
-|               | DELETE  | Löscht einen bestehenden Nutzer.                            |                  |                  |
+| /users| GET     | Gibt alle Benutzer in einer Liste aus.                      |  text/plain           | application/json |
+| /users{id} | GET     | Gibt Informationen eines bestimmten Nutzers aus.            | text/plain       | application/json |
+|               | DELETE  | Löscht einen bestehenden Nutzer.                            | text/plain    |                  |
 |               | POST    | Erstellt einen neuen Nutzer.                                | application/json | application/json |
 |               | PUT     | Aktualisiert Daten eines bestehenden Nutzers.               | application/json | application/json |
