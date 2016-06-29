@@ -1,4 +1,4 @@
-# Präsentaionslogik
+# Präsentationslogik
 
 Die Präsentationslogik stellt eine Benutzerschnittstelle auf dem Client dar, die Interaktionsmöglichkeiten zur Verfügung stellt und Aussehen sowie Präsentation definiert. Als Werkzeug zur Bewerkstelligung der Präsentation wird das im Workshop vorgestellte EJS Modul.     
 
