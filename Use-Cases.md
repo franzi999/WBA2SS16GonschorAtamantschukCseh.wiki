@@ -1,5 +1,5 @@
 # Use Cases    
-![](https://github.com/franzi999/Bilder/blob/master/Untitled%20Diagram.png)    
+![](https://github.com/franzi999/Bilder/blob/master/Images/Mitfahrgelegenheit.jpg)    
 Im folgenden werden die Use Cases zu unserer Mitfahrgelegenheiten Anwendung erläutert.   
 In unserem Use Case Diagramm gibt es zwei Arten von Akteuren. Es gibt den User, welcher die Anwendung mit ihren Use Cases nutzen möchte und zum anderen gibt es den Administrator, dem weitere Use Cases im Hintergrung zu Verfügung stehen.    
 Ein **User** kann auf das Feld "Fahrt erstellen" klicken. Dann muss er ein Formular zu der Fahrt ausfüllen die er seinen Kommilitonen zur Verfügung stellen möchte. Dabei muss er Informationen, wie seinen Vor- und Nachnamen, Telefonnummer, Handynummer, Emailadresse und Fahrzeug angeben. Mit diesen Informationen wird ein neuer User angelegt. Falls man bereits aktiv war, wird man bereits eine User-ID haben. Diese kann man im Feld weiter unten eintragen, so dass eindeutig ist um welchen Anbieter es sich handelt.      
