@@ -30,4 +30,6 @@ Beziеhung zwischen `Users` und `Fahrten` kann in der rationalen Datenbank folge
 Daraus wird klar, dass der Benutzer erstmal `User`-Daten angeben muss, danach kann eine Fahrt erstellt werden. Benutzer kann dabei mehrere Fahrten erstellen. Verknüpfung `User` zu `Fahrt` geschieht über `id` des Benutzers     
         
 Als Instrument für die Umsetzung der oben aufgeführten Datenbank wird **Redis** benutz. Dabei werden die im Workshop vorgestellten
-`SET` und `GET`-Methoden jewiels für das Erstellen und die Ausgabe der Benutzer und Fahrten umgesetzt. Da die Funktionalität des Redis-Datenbanksystems der Projektidee völlig entspricht, wurden alternativen wie zum Beispiel "NoSQL" nicht in betracht genommen.
+`SET` und `GET`-Methoden jewiels für das Erstellen und die Ausgabe der Benutzer und Fahrten umgesetzt. Da die Funktionalität des Redis-Datenbanksystems der Projektidee völlig entspricht, wurden Alternativen wie zum Beispiel "NoSQL" zwar in Betracht genommen, doch aufgrund der guten Übersichtlichkeit und relativ einfachen Struktur ist Redis eine sinnvolle Entscheidung.     
+    
+Die Verwaltung aller notwendigen Daten geschieht auf Seite des Dienstanbieters. Datenhaltung auf dem Dienstnutzers wurde im Rahmen des Projekts nicht vorgesehen.
