@@ -4,6 +4,6 @@ Im Folgenden die Beiteilung der einzelnen Teammitglieder an den Workshop Aufgabe
 
 | Bearbeiter           | Workshop Aufgaben | Projektidee | Dienstgeber | Dienstnutzer  | Dokumentation |
 |----------------------|-------------------|-------------|-------------|---------------|---------------|
-| Franziska Gonschor   | 33.3              | 33.3        | 20%         | 10%           |               |
-| Krisztian Cseh       | 33.3              | 33.3        | 20%         | 10%           |               |   
+| Franziska Gonschor   | 33.3              | 33.3        | 20%         | 10%           | 70%           |
+| Krisztian Cseh       | 33.3              | 33.3        | 20%         | 10%           | 10%           |   
 | Sergej Atamantschuk  | 33.3              | 33.3        | 60%         | 80%           | 20%           |
